@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://itoutsource360.com"><img src="baku-to-berlin/logo.svg" width="72" alt="IT Outsource 360"></a>
+<a href="https://itoutsource360.com"><img src=".github/logo.svg" width="88" alt="IT Outsource 360"></a>
 
 # Made with Code
 
