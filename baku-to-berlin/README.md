@@ -39,6 +39,19 @@ python film.py 3 7.5 10 17
 
 ## How it works
 
+| File | What it does |
+| :--- | :--- |
+| [`new_year.py`](new_year.py) | Start here. The formulas of the towers, the fire, the data link and the logo |
+| [`scene.py`](scene.py) | Builds both cities, the sea and the stars, and moves them |
+| [`camera.py`](camera.py) | One camera move from Baku to Berlin without a cut |
+| [`rhythm.py`](rhythm.py) | Connects the picture to the music |
+| [`finale.py`](finale.py) | Snow, the logo and the burning 2027 |
+| [`captions.py`](captions.py) | Services, the greeting and the running code |
+| [`renderer.py`](renderer.py), [`glyphs.c`](glyphs.c) | Draw the letters as light and add the glow |
+| [`music.py`](music.py) | Composes the soundtrack |
+| [`film.py`](film.py) | Puts the frames together and writes the video |
+| [`config.py`](config.py) | Size, fonts and colors |
+
 **A tower is one formula.** Its width changes with height, and a small push to the side bends the tip like a flame. The fire is two sine waves and a palette from dark red to almost white.
 
 **Letters are light.** Each letter is a point in 3D. The C code adds its brightness to the picture, so many small letters together start to glow. A depth buffer hides what is behind a building.

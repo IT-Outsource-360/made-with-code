@@ -20,9 +20,9 @@ Every video in this repository is drawn by a program, and here is that program.
 
 ## Videos
 
-| Preview | Video | Made with |
-| :---: | :--- | :--- |
-| <a href="baku-to-berlin"><img src="baku-to-berlin/preview.gif" width="200" alt="Baku to Berlin preview"></a> | **[Baku to Berlin](baku-to-berlin)**<br>A New Year greeting. The Flame Towers, a data link and the Berlin TV Tower, built from 118,826 letters. The music is code too. | Python, NumPy, C |
+| Preview | Video |
+| :---: | :--- |
+| <a href="baku-to-berlin"><img src="baku-to-berlin/preview.gif" width="200" alt="Baku to Berlin preview"></a> | **[Baku to Berlin](baku-to-berlin)**<br>A New Year greeting. The Flame Towers, a data link and the Berlin TV Tower, built from 118,826 letters. The music is code too. |
 
 ## How this repository works
 
