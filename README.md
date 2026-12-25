@@ -13,7 +13,8 @@ Every video in this repository is drawn by a program, and here is that program.
 [LinkedIn](https://www.linkedin.com/company/itoutsource360) ·
 [Instagram](https://www.instagram.com/itoutsource360/) ·
 [Facebook](https://www.facebook.com/people/IT-Outsource-360/61572823526296/) ·
-[YouTube](https://www.youtube.com/@itoutsource-360)
+[YouTube](https://www.youtube.com/@itoutsource-360) ·
+[TikTok](https://www.tiktok.com/@it.outsource.360)
 
 </div>
 
@@ -28,11 +29,6 @@ Every video in this repository is drawn by a program, and here is that program.
 - **One folder is one video.** Everything a video needs is inside its own folder.
 - Each folder has its own README: what you see, how it works and how to run it.
 - Came here from one of our posts? Open the folder with the name of the video.
-
-```
-made-with-code/
-└── baku-to-berlin/     Happy New Year 2027
-```
 
 ## Who we are
 
