@@ -28,3 +28,5 @@ Not covered by the license above:
   previews and videos). All rights reserved.
 - The fonts in the "fonts" folders. They are licensed under the SIL Open Font
   License 1.1, and the license text is next to each font.
+- The recorded movement in "motion.npz" files. It comes from the CMU Graphics
+  Lab Motion Capture Database (mocap.cs.cmu.edu), free for all uses.
