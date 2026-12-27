@@ -3,3 +3,5 @@ __pycache__/
 output/
 music.wav
 .venv/
+node_modules/
+package-lock.json

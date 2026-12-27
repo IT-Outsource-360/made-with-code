@@ -1,0 +1,7 @@
+{
+  "name": "living-login",
+  "private": true,
+  "type": "module",
+  "scripts": { "video": "node make.mjs" },
+  "dependencies": { "playwright": "1.63.0" }
+}
